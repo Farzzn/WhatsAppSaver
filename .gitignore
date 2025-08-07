@@ -73,3 +73,24 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# ChatGPT Suggested .gitignore for React Native Android
+
+# Android app build outputs
+android/app/build/
+
+# Release keys and credentials
+android/app/my-release-key.keystore
+*.jks
+*.pem
+
+# Local Gradle config
+android/.gradle/
+.gradle/
+
+# Misc
+.env
+*.log
+
+# Expo Go cache (if used earlier)
+.expo/
